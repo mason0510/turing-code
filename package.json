@@ -1,0 +1,38 @@
+{
+  "name": "turing-code",
+  "version": "1.1.7",
+  "description": "Turing Code CLI binary installer for macOS x64/arm64, Linux x64, and Windows x64.",
+  "type": "module",
+  "bin": {
+    "turing": "./bin/turing.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.mjs"
+  },
+  "files": [
+    "README.md",
+    "bin/turing.js",
+    "bin/turingopenai.js",
+    "bin/turinggoogle.js",
+    "bin/turinggrok.js",
+    "bin/turingclaude.js",
+    "bin/turinggemini.js",
+    "bin/turingp.js",
+    "bin/presetLauncher.js",
+    "bin/providerConfig.js",
+    "scripts/postinstall.mjs"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "license": "UNLICENSED"
+}
