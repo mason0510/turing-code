@@ -1,7 +1,7 @@
 {
   "name": "turing-code",
   "version": "1.1.7",
-  "description": "Turing Code CLI binary installer for macOS x64/arm64, Linux x64, and Windows x64.",
+  "description": "Open-source npm client installer for the Turing multimodal CLI.",
   "type": "module",
   "bin": {
     "turing": "./bin/turing.js"
@@ -34,5 +34,22 @@
     "x64",
     "arm64"
   ],
-  "license": "UNLICENSED"
+  "license": "MIT",
+  "homepage": "https://github.com/mason0510/turing-code#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mason0510/turing-code.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mason0510/turing-code/issues"
+  },
+  "keywords": [
+    "turing",
+    "cli",
+    "ai",
+    "multimodal",
+    "openai",
+    "gemini",
+    "grok"
+  ]
 }
